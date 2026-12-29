@@ -1,0 +1,11 @@
+[project]
+name = "de-hw9-graphs"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7,<8",
+    "matplotlib>=3.10,<4",
+    "nbclient>=0.10,<1",
+    "networkx>=3.5,<4",
+    "pandas>=2.3,<3",
+]
